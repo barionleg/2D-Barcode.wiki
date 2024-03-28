@@ -16,7 +16,7 @@ https://ka.wikipedia.org/wiki/ზურღან_გემაზაშვილ�
 [![image](https://github.com/barionleg/2D-Barcode/assets/102619282/90cfd3f8-3d5b-4334-88bb-fb53492ba8e4)
 ](https://www.classicfm.com/discover-music/music-theory/why-are-there-only-12-notes-in-western-music/)
 
-
+https://www.classicfm.com/discover-music/music-theory/why-are-there-only-12-notes-in-western-music/
 
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/aa6fb39c-030c-4454-859e-f77ab93b08f7)
 https://en.wikipedia.org/wiki/Puiseux_series
