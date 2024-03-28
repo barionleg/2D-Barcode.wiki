@@ -18,7 +18,12 @@ https://ka.wikipedia.org/wiki/ზურღან_გემაზაშვილ�
 
 https://www.classicfm.com/discover-music/music-theory/why-are-there-only-12-notes-in-western-music/
 
-![image](https://github.com/barionleg/2D-Barcode/assets/102619282/aa6fb39c-030c-4454-859e-f77ab93b08f7)
+ნაცნობი ფორმები ბარკოდის ირგვლიც. დაკლიკეთ სურათი და fysichemie მეცნიერების გენეტიკურ გრანდ პარანტის პეიჯზე იხილავთ, რომ სახელმწიფო დაზღვევა აგერ 
+250  წლის ხდება 🥇 🔢 
+
+[![image](https://github.com/barionleg/2D-Barcode/assets/102619282/aa6fb39c-030c-4454-859e-f77ab93b08f7)
+](https://www.facebook.com/2OTAN/posts/pfbid0viDmpCxfick9sMTNuB3Jpn7fUnbzTnehwJxQZCAKnBssLLE3yaBMTyw5nMit4MTFl)
+
 https://en.wikipedia.org/wiki/Puiseux_series
 
 Усеченные разложения Пюизо = одно из моих уникальных воспоминании, достигнутых после начала эксперимента в Королевстве Швеции, когда я решил думать онлайн ... 
