@@ -13,7 +13,7 @@ https://en.wikipedia.org/wiki/IPA_vowel_chart_with_audio
 
 https://ka.wikipedia.org/wiki/ზურღან_გემაზაშვილი
 
-GABიDE [იყო ეგეთი მოვლენა]
+GABიDE [იყო ეგეთი მოვლენა ©hemiЭ€ ჼиография]
 
 [![image](https://github.com/barionleg/2D-Barcode/assets/102619282/90cfd3f8-3d5b-4334-88bb-fb53492ba8e4)
 ](https://www.classicfm.com/discover-music/music-theory/why-are-there-only-12-notes-in-western-music/)
