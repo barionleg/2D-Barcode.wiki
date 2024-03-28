@@ -1,36 +1,6 @@
 https://en.wikipedia.org/wiki/Help:IPA/French
+![image](https://github.com/barionleg/2D-Barcode/assets/102619282/02088a68-391d-4a62-954e-2486b92088b7)
 
-<html>
-<body>
-<!--StartFragment-->
-IP| Examples | English approximation
---| -- | --
-b | bon | about
-d | deux, grande, Djibouti | today
-f | faire, vif | festival
-ɡ | garçon, longue | again
-k | corps, avec, quand, Irak | sky
-l | laisser, possible, seul | law
-m | même | moo
-n | nous, bonne | no
-ɲ | gagner, champagne[1] | canyon
-ŋ | camping, funk[2] | camping
-p | père, groupe | spy
-ʁ | regarder, nôtre[3] | Guttural R: Scottish English loch, but voiced; Northumbrian burr
-s | sans, ça, assez, soixante, six | sir
-ʃ | chance, tchèque | shoe
-t | tout, thé, tchèque | sty
-v | vous, wagon, neuf heures | vein
-z | zéro, raison, chose, deuxième | zeal
-ʒ | jamais, visage, Djibouti | measure
-
-j | fief, payer, fille, travail, hier | yet
-w | oui, loi, moyen, web, whisky | wet
-ɥ | huit, Puy | between wet and yet
-
-<!--EndFragment-->
-</body>
-</html>
 
 https://en.wikipedia.org/wiki/IPA_vowel_chart_with_audio
 
