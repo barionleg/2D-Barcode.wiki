@@ -18,6 +18,8 @@ BOLD_NZ_Lepidoptera.fas = Fjärilar Insekter = Zizina otis labradus =
 dNA АИb bA℞kod  🐨🦍 miwagve below [image 🖼 below on bargorillian or barkoallian, not remembar exactly, have to look on grandmas data 📝 notebs]
 imazing bild by dr. Aibolit on https://aibolem.github.io/bistro/
 
+
+
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/a32cd509-ab5a-4245-91ae-0fe6b22c1c86)
 
 
