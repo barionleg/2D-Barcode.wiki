@@ -1,3 +1,6 @@
+https://barionleg.github.io/jQuery-Webcam-Light-Sensor/
+https://github.com/barionleg/jQuery-Webcam-Light-Sensor/
+
 https://github.com/barionleg/jQuery-Webcam-Light-Sensor/wiki/255-bright-to-0-d'ARK-%F0%9F%A5%9A-faberge%C2%A9
 
 137 light intensivity
