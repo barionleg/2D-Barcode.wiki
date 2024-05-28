@@ -5,6 +5,12 @@ https://barionleg.github.io/2D-Barcode/
 
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/9811a20c-5c12-4d76-a820-e6b0fa1d4bb1)
 
+🅾🅱💲!: På detta vebbsidan genereras ej ⏏ fullt bar 🐮 kod; så forsök enkelt version då 🌖 ner 👇  
+
+https://barionleg.github.io/2D-Barcode/easybar.html  🏘
+
+![image](https://github.com/barionleg/2D-Barcode/assets/102619282/f35229c3-9465-4b26-8c9f-1041ac4380ef)
+
 [103_Kanji](https://github.com/barionleg/2D-Barcode/wiki/103_Kanji)
 
 [1‐255 Infinite‐Storage‐Glitch](https://github.com/barionleg/2D-Barcode/wiki/1%E2%80%90255-Infinite%E2%80%90Storage%E2%80%90Glitch)
