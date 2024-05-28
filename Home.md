@@ -9,6 +9,8 @@ https://barionleg.github.io/2D-Barcode/
 
 https://barionleg.github.io/2D-Barcode/easybar.html  🏘
 
+Simplifyed 2D‐Barcode I II II I ПРОСтОквАшиН²Ø 📦 упрощённая 🎛 
+
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/f35229c3-9465-4b26-8c9f-1041ac4380ef)
 
 [103_Kanji](https://github.com/barionleg/2D-Barcode/wiki/103_Kanji)
