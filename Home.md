@@ -5,7 +5,7 @@ https://barionleg.github.io/2D-Barcode/
 
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/9811a20c-5c12-4d76-a820-e6b0fa1d4bb1)
 
-🅾🅱💲!: På detta 🎲 vebbsidan genereras ej ⏏ fullt bar128©°de ⚁ 🐮 kod; så forsök enkelt version då 🌖 ner 👇  
+🅾🅱💲!: På detta vebbsidan genereras 🎲 ej ⏏ fullt bar128©°de ⚁ 🐮 kod; så forsök enkelt version då 🌖 ner 👇  
 
 https://barionleg.github.io/2D-Barcode/easybar.html  🏘
 
