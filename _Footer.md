@@ -10,7 +10,7 @@ Absolute zero is the coldest possible thermodynamic temperature, 0 K. The triple
 
 We add 273.15 to °C to get kelvins because that's the difference between 0 K and 0 °C. We don't add 273.16 because the triple point is not 0 °C.
 
-TO view µBA℞ conventer to ₽A$©AL click on image below 🥕 
+TO view µBA℞ conventer to ₽A$©AL click on image below 🥕 https://www.thermopedia.com/content/1150/
 
 [![image](https://github.com/barionleg/2D-Barcode/assets/102619282/de02af5e-ff17-4d0f-89fe-2521eb00efe4)](https://www.translatorscafe.com/unit-converter/fr-FR/pressure/23-1/millibar-pascal/)
 
