@@ -1,4 +1,6 @@
-# When I 💽 code speiskit relative egzoplanets visualisation I get 🐐 in code such codé: `if(obj['p_temp']<323.16&&obj['p_temp']>273.16&&obj['p_radius']<100){heatcolor=new THREE.Color(0x00ff00);}` 
+ბ. ₽჻ Asternak.com = мосიкаЛ гет ©A
+
+# When I 💽 code speiskit relative egzoplanets visualisation I get 🐐 in code such codé i https://www.asterank.com/exoplanets betaversion med georgiska tider i main.js epoque: `if(obj['p_temp']<323.16&&obj['p_temp']>273.16&&obj['p_radius']<100){heatcolor=new THREE.Color(0x00ff00);}` 
 
 it means to show egzoplanets with 🌏 planet🌡 temp range <323.16&&obj['p_temp']>273 wich means 0° to 50° range 🌏 planet with  / baraxel, none | straightbaraxel. $Å, jag bestämm att så kallad ♨ 🧓 age proportial to atmospherik 🌡 temperature & pressure atmosphérique ... მააშ, gau ⬅👈! 
 
