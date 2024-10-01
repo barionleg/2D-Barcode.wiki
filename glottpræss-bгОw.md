@@ -15,7 +15,7 @@ glottpress
 
 ლი ბ.
 
-ირასსიЯ₽ 20241001 Tisdag [დეი Фof тОмmoroou, პაჩან ... ]
+[ირასსიЯ₽](https://barionleg.github.io/2D-Barcode/RU-545-item22.pdf) 20241001 Tisdag [დეი Фof тОмmoroou, პაჩან ... ]
 
 ![image](https://github.com/user-attachments/assets/73ddcb7c-6573-421b-81ef-a317a802777d)
 
