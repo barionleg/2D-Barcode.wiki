@@ -3,7 +3,7 @@ https://github.com/barionleg/2D-Barcode/wiki/
 i / we har massor av jobbet på sig, men gPu3იტЯ "ДРузнииЯ" dugger och är försennat för att drüvva / driva multiples eller ett hon till målet i MOCik d'BÅ₽ mitt hem, då jobbar flesta ... som talar i mitt hem d'BÅRdœвый КРЕМЛЁВი 
 
 
-glottpress
+[glottpress  ](https://media.rss.com/h-m/feed.xml)
 
 როცხა მევლიან დანკეშოჼები, მერმე გევიღვიძებთ იერთად ვუკეთვეს სამყაროში იმავ დილას, რა ღამითაც იკრავოტში 'დევიძინებთ' ...
 
