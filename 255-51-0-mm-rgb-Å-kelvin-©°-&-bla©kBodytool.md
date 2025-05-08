@@ -1,5 +1,10 @@
 # [2D-Barcode](https://github.com/barionleg/2D-Barcode)
 
+<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
+
+<img src="https://github.com/barionleg/2D-Barcode/blob/master/Color_temperature_black_body_800-12200K.svg" height="100"/>
+
+
 https://barionleg.github.io/2D-Barcode/rgbakelvinc.html
 
 # 255  51   0 mm rgb Å kelvin ©° & bla©kBodytool
