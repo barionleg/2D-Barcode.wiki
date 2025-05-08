@@ -1,6 +1,9 @@
 [Welcome to the 2D-Barcode wiki!
 ](https://github.com/barionleg/2D-Barcode/wiki/)
 
+<img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="100"/>
+
+
 https://barionleg.github.io/2D-Barcode/
 
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/9811a20c-5c12-4d76-a820-e6b0fa1d4bb1)
@@ -132,3 +135,27 @@ A_Z_book_ÅÄ_m_Ø₽€_lი_ზᵉ
 https://de.wikipedia.org/wiki/Morsecode
 
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/b47aa7b0-1493-43a9-adb1-fae50c201378)
+
+___
+___
+
+## 255 51 0 
+
+mm
+
+# rgb Å kelvin ©° & bla©kBodytool
+
+https://barionleg.github.io/2D-Barcode/rgbakelvinc.html
+
+![image](https://github.com/user-attachments/assets/15993ac1-d149-4470-986f-584c6a1771f7)
+
+___
+___
+
+
+
+# Chemicle formules Smiles definition
+
+https://barionleg.github.io/2D-Barcode/BJ_All_TEST_Mols_1600.txt
+
+![image](https://github.com/user-attachments/assets/7ae19b9a-0d6a-40fa-86e8-8b9d0cd3c4db)
