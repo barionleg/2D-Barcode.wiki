@@ -1,5 +1,7 @@
 [Welcome to the okanjirec wiki!](https://github.com/barionleg/okanjirec/wiki/Home)
 
+# OKANJIREC
+
 # let's search [爾](https://github.com/barionleg/kanji3002/wiki)
 
 
