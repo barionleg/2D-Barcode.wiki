@@ -39,3 +39,6 @@ lokalt: E:\Users\*****\Pictures\Solar Audio\casio
 ©YAMÅHÄтი ©Å$I/Ø [3©Камертон](https://ru.wikipedia.org/wiki/Камертон) sedan 1932 i TbIiC
 
 ![image](https://github.com/user-attachments/assets/34656d04-19be-4845-beec-ea0f1a3a15d8)
+
+<img src="https://github.com/user-attachments/assets/41722947-f7af-449f-b71c-d7a01014d273" height="200px">
+
