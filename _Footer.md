@@ -27,3 +27,11 @@ https://www.translatorscafe.com/unit-converter/fr-FR/pressure/23-1/millibar-pasc
 https://en.wikipedia.org/wiki/DNA_barcoding
 
 ![image](https://github.com/barionleg/2D-Barcode/assets/102619282/07bc60e3-680d-4606-ac02-cc526b22689a)
+
+დავალება ზოგისათვის საყვარელი საშინაო, ხოლო ზოგისათვისაც კი საზღვარგარეწრიული საშინელი ჩემთან ერთად ანუ ... აბი_3А_Лöвкаа ... არ დეიწყოთ ნივიჟუ და რაცხა, ნუ დაკარგავთ თვალებს შემდეგ ცხოვრებაში ... გირჩევთ თქვენს ცელებზე გადასხდეთ და გამოგაზოთ ...
+
+ВЫЗучить бЛиже чем принятО у πРоДРузЯнкА
+
+©YAMÅHÄтი ©Å$I/Ø [3©Камертон](https://ru.wikipedia.org/wiki/Камертон) sedan 1932 i TbIiC
+
+![image](https://github.com/user-attachments/assets/34656d04-19be-4845-beec-ea0f1a3a15d8)
