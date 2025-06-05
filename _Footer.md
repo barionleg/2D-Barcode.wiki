@@ -40,5 +40,5 @@ lokalt: E:\Users\*****\Pictures\Solar Audio\casio
 
 ![image](https://github.com/user-attachments/assets/34656d04-19be-4845-beec-ea0f1a3a15d8)
 
-<img src="https://github.com/user-attachments/assets/41722947-f7af-449f-b71c-d7a01014d273" height="200px">
+<img src="https://github.com/user-attachments/assets/41722947-f7af-449f-b71c-d7a01014d273" height="200px"> METRი FიURCHE (gæffel) чтО на РЛАЗ ДЕ'©КЛЮЧიი (Place de Clichy nearby PÖRTE dE Clichy)
 
