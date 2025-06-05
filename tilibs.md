@@ -1,6 +1,9 @@
 [Welcome to the tilibs wiki!
 ](https://github.com/barionleg/tilibs/wiki/Home)
 
+![image](https://github.com/user-attachments/assets/fa59be68-45c3-4138-a697-189c7e8ff789)
+
+
 https://github.com/barionleg/tilibs/releases/tag/1.18
 
 
