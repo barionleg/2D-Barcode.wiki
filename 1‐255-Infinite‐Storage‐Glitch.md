@@ -1,4 +1,6 @@
-Welcome to the Infinite-Storage-Glitch wiki!
+[Welcome to the Infinite-Storage-Glitch wiki!
+](https://github.com/barionleg/2D-Barcode/wiki/1%E2%80%90255-Infinite%E2%80%90Storage%E2%80%90Glitch/)
+
 
 Why we hunting on things between 1-255? Are you a woman? I have good theory about how to take with all this information to other planets?
 genetic info exchange between different planets are a long experience!
