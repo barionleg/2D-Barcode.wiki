@@ -1,6 +1,6 @@
 https://github.com/barionleg/Barcoding_invertebrate_biodiversity
 
-https://www.mbr-pwrc.usgs.gov/software/specrich2.shtml
+https://www.mbr-pwrc.usgs.gov/software/specrich2.html
 
 Вычислить оценки видового богатства
 
